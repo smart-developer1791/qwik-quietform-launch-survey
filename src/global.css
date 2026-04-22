@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=IBM+Plex+Sans:wght@400;500;600;700&family=Fragment+Mono&display=swap");
+@import "tailwindcss";
+
+:root {
+  --paper: #f3ead8;
+  --cream: #fff9ea;
+  --ink: #17211c;
+  --leaf: #596f55;
+  --sun: #eec65c;
+  --coral: #c46f58;
+  --blueprint: #6f8ea8;
+}
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", sans-serif;
+  --font-serif: "Fraunces", serif;
+  --font-mono: "Fragment Mono", monospace;
+  --color-paper: var(--paper);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-leaf: var(--leaf);
+  --color-sun: var(--sun);
+  --color-coral: var(--coral);
+  --color-blueprint: var(--blueprint);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at 12% 8%,
+      rgba(238, 198, 92, 0.36),
+      transparent 24rem
+    ),
+    radial-gradient(
+      circle at 90% 78%,
+      rgba(111, 142, 168, 0.22),
+      transparent 26rem
+    ),
+    linear-gradient(90deg, rgba(23, 33, 28, 0.055) 1px, transparent 1px),
+    linear-gradient(rgba(23, 33, 28, 0.055) 1px, transparent 1px), var(--paper);
+  background-size:
+    auto,
+    auto,
+    46px 46px,
+    46px 46px,
+    auto;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+.quiet-hero {
+  isolation: isolate;
+}
+
+.quiet-hero::before {
+  content: "";
+  position: absolute;
+  right: -8rem;
+  bottom: -10rem;
+  width: min(42rem, 72vw);
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(238, 198, 92, 0.32), transparent 60%),
+    radial-gradient(
+      circle at 30% 20%,
+      rgba(255, 249, 234, 0.14),
+      transparent 42%
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.quiet-hero::after {
+  content: "";
+  position: absolute;
+  inset: 1rem;
+  border: 1px solid rgba(255, 249, 234, 0.1);
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.survey-sheet {
+  isolation: isolate;
+}
+
+.survey-sheet::before {
+  content: "";
+  position: absolute;
+  top: -10rem;
+  right: -8rem;
+  width: min(40rem, 76vw);
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(238, 198, 92, 0.26), transparent 62%),
+    radial-gradient(
+      circle at 35% 35%,
+      rgba(111, 142, 168, 0.14),
+      transparent 48%
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.fold-corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: clamp(4rem, 12vw, 8rem);
+  aspect-ratio: 1;
+  border-left: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.78),
+      rgba(238, 198, 92, 0.42)
+    ),
+    var(--paper);
+  clip-path: polygon(100% 0, 100% 100%, 0 0);
+  z-index: 0;
+}
+
+.notebook-card {
+  box-shadow: 7px 7px 0 var(--ink);
+}
+
+.ticket-card {
+  position: relative;
+}
+
+.ticket-card::before {
+  content: "";
+  position: absolute;
+  top: -0.45rem;
+  left: 1.4rem;
+  right: 1.4rem;
+  height: 0.65rem;
+  border: 1px solid var(--ink);
+  border-bottom: 0;
+  border-radius: 1rem 1rem 0 0;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(23, 33, 28, 0.18),
+      rgba(23, 33, 28, 0.18) 7px,
+      transparent 7px,
+      transparent 14px
+    ),
+    var(--sun);
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/web-manifest-combined.json",
+  "name": "Quietform Launch Survey",
+  "short_name": "Quietform",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3ead8",
+  "theme_color": "#17211c",
+  "description": "Minimal Qwik launch survey with optimistic submissions and static deployment."
+}
